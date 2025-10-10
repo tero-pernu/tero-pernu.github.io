@@ -12,14 +12,37 @@
         font-weight: 300;
         color: #d8d8d8;
     }
-    .main {width: 55%;}
+    .main {width: 55%;margin: 10% auto;}
     @media (max-width: 1000px) {
         .main {width: 75%;}
     }
     h1 {font-size: 1.25rem;font-weight: 500;color:#eee;}
     h2 {font-size: 1.15rem;color:#eee;}
     p {font-size: 1rem;}
-
+    p.ihqu {animation:pulse 1s infinite; }
+    p.ihqu > i {position: relative;width: 100px;height: 90px;margin-left: -100px;
+    }
+    p.ihqu > i:before, p.ihqu > i:after { 
+        position: absolute; 
+        content: ""; 
+        left: 50px; 
+        top: 0; 
+        width: 50px; 
+        height: 80px; 
+        background: #440c0c; 
+        border-radius: 50px 50px 0 0; 
+        transform: rotate(-45deg);  
+        transform-origin: 0 100%;
+        animation:pulsecolor 1s infinite;
+    } 
+    p.ihqu > i:after { 
+      left: 0; 
+      transform: rotate(45deg); 
+      transform-origin :100% 100%;
+      animation:pulsecolor 1s infinite;
+    }
+    @keyframes pulse {10% {transform: scale(1.1)}}
+    @keyframes pulsecolor {10% {background: 3c0b0b}}
 </style>
 </head>
 
@@ -31,8 +54,10 @@
     <p>Aijon aloittaa opinnot saadakseni  korkeakoulututkinnon ohjelmistokehityksestä, jotta voisin helpommin päästä uusiin töihin. Nettikoodailua olen tehnyt jo aika pitkään, mutta tutkintoja minulla siitä ei ole.</p>
     <p>Aloitin Centiassa muutaman ohjemointikurssin ja niiden avulla pääsen koulumaailmaan kiinni. Ehkäpä sieltä vielä tieto- ja viestintätekniikan koulupaikkakin aukeaa. Luokkahuoneoppiminen ei ole minulle ominta, vaan haluaisin opiskella itsenäisesti.</p>
     <p>Erilaisia sivustoje on tullut tehtyä aika paljon oman mainostoimiston nimissä. Koska sivustoja täytyy jatkuvasti päivittää ja ylläpitää, ei sivustoja ole juurikaan enää nähtävillä.    </p>
+    <p class="ihqu"><i></i></p>
     </div>
 </body>
 
 
 </html>
+
